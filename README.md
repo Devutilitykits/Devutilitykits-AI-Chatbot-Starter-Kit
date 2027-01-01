@@ -2,6 +2,12 @@
 
 A modern, responsive AI chat application starter with streamed answers, conversation history, provider/model switching, and a modular server-side provider setup.
 
+## Screenshots
+
+Add your screenshots here, for example:
+
+![Devutilitykits AI Chat](screenshots/Chat-Starter-Kit.png)
+
 ## Features
 
 - Polished responsive chat UI with light/dark theme
@@ -84,12 +90,6 @@ This starter is a foundation, not a production SaaS security layer. Before publi
 ## License
 
 MIT — free to use, modify, and distribute. See [LICENSE](LICENSE).
-
-## Screenshots
-
-Add your screenshots here, for example:
-
-![Devutilitykits AI Chat](screenshots/Chat-Starter-Kit.png)
 
 ## License
 
