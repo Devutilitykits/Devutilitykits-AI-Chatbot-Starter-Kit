@@ -1,4 +1,4 @@
-# Orbit AI — Chatbot Starter Kit
+# Devutilitykits AI — Chatbot Starter Kit
 
 A modern, responsive AI chat application starter with streamed answers, conversation history, provider/model switching, and a modular server-side provider setup.
 
