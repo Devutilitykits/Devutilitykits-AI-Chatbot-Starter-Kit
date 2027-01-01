@@ -89,7 +89,7 @@ MIT — free to use, modify, and distribute. See [LICENSE](LICENSE).
 
 Add your screenshots here, for example:
 
-[Devutilitykits AI Chat](screenshots/Chat-Starter-Kit.png)
+![Devutilitykits AI Chat](screenshots/Chat-Starter-Kit.png)
 
 ## License
 
