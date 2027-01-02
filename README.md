@@ -4,7 +4,7 @@ A modern, responsive AI chat application starter with streamed answers, conversa
 
 ## Screenshots
 
-Add your screenshots here, for example:
+Devutilitykits Chat Starter Kit Home:
 
 ![Devutilitykits AI Chat](screenshots/Chat-Starter-Kit.png)
 
